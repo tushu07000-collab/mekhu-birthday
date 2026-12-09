@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff0f5">
+<title>Happy Birthday, Mekhu!</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#fff8fb,#ffe3ee);color:#58384a;font-family:Georgia,serif;text-align:center}
+main{max-width:720px;margin:auto;padding:45px 20px 60px}.eyebrow{font:11px Arial;letter-spacing:4px;text-transform:uppercase;color:#b66a8b}
+h1{font-size:clamp(42px,10vw,76px);font-weight:normal;line-height:1.04;color:#9d426d;margin:20px 0}
+.intro{font:16px/1.7 Arial;color:#94657c}.card{background:#ffffffdc;border:1px solid #f6d2e0;border-radius:24px;padding:26px;margin:24px 0;box-shadow:0 12px 35px #a64e7612}
+h2{font-weight:normal;font-size:28px;color:#9d426d}.reason{background:#fff4f8;border-radius:14px;padding:14px;margin:10px 0;font:15px/1.5 Arial}
+.letter{text-align:left;white-space:pre-line;font-size:17px;line-height:1.85}.sign{text-align:right;color:#9d426d;font-style:italic;margin-top:18px}
+button{border:0;border-radius:30px;background:#9d426d;color:white;padding:15px 24px;font-weight:bold;font-size:15px;cursor:pointer}
+#wish{margin:20px;color:#9d426d;font-size:19px;min-height:28px}footer{font:12px Arial;color:#ad8297;margin-top:32px}
+@media(max-width:500px){main{padding-top:35px}.card{padding:21px 17px}}
+</style>
+</head>
+<body>
+<main>
+<div class="eyebrow">A little surprise, made just for you</div>
+<h1>Happy Birthday,<br>Mekhu! ♡</h1>
+<p class="intro">Wishing you a day filled with smiles, lovely surprises, and all the happiness you deserve.</p>
+<section class="card">
+<h2>Five little things 💗</h2>
+<div class="reason">♡ Your laugh is my favourite sound.</div>
+<div class="reason">✿ You make ordinary days feel special.</div>
+<div class="reason">☀ The world is kinder with you in it.</div>
+<div class="reason">🎀 You remember the little things I forget.</div>
+<div class="reason">✨ My worst days get shorter when you call.</div>
+</section>
+<section class="card">
+<h2>A little note for you 💌</h2>
+<div class="letter">I keep thinking about how lucky I got with you. You have seen me at my worst and stayed anyway, and I do not say thank you nearly enough for that. 🤍
+
+This year, I hope life is gentle with you. I hope you get countless reasons to smile, new memories to treasure, and all the good things your heart has been wishing for.
+
+Thank you for being you. Have the happiest birthday, Mekhu. You deserve a beautiful year ahead! 💗</div>
+<div class="sign">With lots of good wishes,<br>Tushar</div>
+</section>
+<button onclick="document.getElementById('wish').textContent=['May this year bring you happy surprises and beautiful memories. 💗','Keep shining in your own lovely way. ✨','Wishing you laughter, peace, and a hundred little reasons to smile. 🌷'][Math.floor(Math.random()*3)]">Tap for a birthday wish ✨</button>
+<div id="wish" aria-live="polite"></div>
+<footer>Made with care by Tushar · Happy Birthday, Mekhu ♡</footer>
+</main>
+</body>
+</html>
